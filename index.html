@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap site</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarTogglerDemo01"
+            aria-controls="navbarTogglerDemo01"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <a class="navbar-brand" href="#"
+              >Livraria <i class="bi bi-book"></i
+            ></a>
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Sobre nós</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#conheca-nossa-loja">Conheça Nossa Loja</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Nossas Obras</a>
+              </li>
+            </ul>
+
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Carousel -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://i.imgur.com/FshshgD.jpeg"
+            class="d-block w-100"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5></h5>
+            <p></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/32651700/pexels-photo-32651700.jpeg"
+            class="d-block w-100"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Livros Para todos os Gostos!</h5>
+            <p>Relaxe e fuja da rotina.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/32058293/pexels-photo-32058293.jpeg"
+            class="d-block w-100"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Thi</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- Cards Section -->
+    <!-- Seção 1: Lançamentos -->
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Mais Vendidos</h2>
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <div
+        class="row row-cols-1 row-cols-md-3 row-cols-lg-3 g-4 justify-content-center"
+      >
+        <!-- Card 1 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://i.imgur.com/v3NB5VM.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title"> Café com Deus Pai #1</h5>
+              <p class="card-text">
+               
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Que tal desfrutar de um momento íntimo com alguém que te ama e tem as respostas para todas as suas aflições?</li>
+              <li class="list-group-item">Essa é a experiência que você encontra em cada página de Café com Deus Pai. São 366 mensagens que te levarão a uma jornada com devocionais diários ao longo do ano, onde você é convidado a ter um encontro com Deus Pai.</li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://i.imgur.com/wdFUM0w.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">A Biblioteca da Meia-Noite </h5>
+              <p class="card-text">
+               (Matt Haig e Adriana Fidalgo)
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Aos 35 anos, Nora Seed é uma mulher cheia de talentos e poucas conquistas. Arrependida das escolhas que fez no passado, ela vive se perguntando o que poderia ter acontecido caso tivesse vivido de maneira diferente. Após ser demitida e seu gato ser atropelado, Nora vê pouco sentido em sua existência e decide colocar um ponto final em.</li>
+              <li class="list-group-item"></li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://i.imgur.com/m58ZlZY.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">É Assim que Acaba: 1 </h5>
+              <p class="card-text">
+              (Colleen Hoover e Priscila Catão)
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Em É Assim que Acaba, Colleen Hoover nos apresenta Lily, uma jovem que se mudou de uma cidadezinha do Maine para Boston, se formou em marketing e abriu a própria floricultura. E é em um dos terraços de Boston que ela conhece Ryle, um neurocirurgião confiante, teimoso e talvez até um pouco arrogante, com uma grande aversão a relacionamentos, mas que se sente muito atraído por ela.</li>
+              <li class="list-group-item"></li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://i.imgur.com/6KbocRb.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">É Assim que Começa </h5>
+              <p class="card-text">
+                (Colleen Hoover e Priscila Catão)
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Em É Assim que Começa, livro 2 da série É Assim que Acaba, Lily Bloom continua administrando uma floricultura. Seu ex-marido abusivo, Ryle Kincaid, ainda é um cirurgião. Mas agora os dois estão oficialmente divorciados e dividem a guarda da filha, Emerson.</li>
+              <li class="list-group-item">Quando Lily esbarra em Atlas ― com quem não fala há quase dois anos ―, parece que finalmente chegou o momento de retomar o relacionamento da adolescência, já que ele também está solteiro e parece retribuir os sentimentos de Lily. Mas apesar de divorciada, Lily não está exatamente livre de Ryle. </li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://i.imgur.com/DgBvHof.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">O homem mais rico da Babilônia </h5>
+              <p class="card-text">
+               (George S Clason e Luiz Cavalcanti de M. Guerra)
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">An item</li>
+              <li class="list-group-item">Baseando-se nos segredos de sucesso dos antigos babilônicos ― os habitantes da cidade mais rica e próspera de seu tempo ―, O homem mais rico da Babilônia mostra soluções ao mesmo tempo sábias e muito atuais para evitar a falta de dinheiro, como não desperdiçar recursos durante tempos de opulência, buscar conhecimento e informação em vez de apenas lucro, assegurar uma renda para o futuro, manter a pontualidade no pagamento de dívidas e, sobretudo, cultivar as próprias aptidões, tornando-se cada vez mais habilidoso e consciente.</li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/e4c41488-881b-4747-893f-e900221cd845.png"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Tudo é rio</h5>
+              <p class="card-text">
+              (Carla Madeira)
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Com uma narrativa madura, precisa e ao mesmo tempo delicada e poética, Tudo é rio narra a história do casal Dalva e Venâncio, que tem a vida transformada após uma perda trágica, resultado do ciúme doentio do marido, e de Lucy, a prostituta mais depravada e cobiçada da cidade, que entra no caminho deles, formando um triângulo amoroso.</li>
+              <li class="list-group-item"></li>
+              <li class="list-group-item"></li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção Conheça Nossa Loja -->
+    <section id="conheca-nossa-loja" class="py-5">
+      <div class="position-relative">
+        <video 
+          class="w-100" 
+          autoplay 
+          loop 
+          muted 
+          style="height: 50vh; object-fit: cover;">
+          <source src="https://www.pexels.com/pt-br/download/video/2675509/" type="video/mp4">
+          Seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+          <h2 class="display-4">Bem-vindo à Nossa Loja</h2>
+          <p class="lead">Descubra uma experiência única de leitura e cultura.</p>
+        </div>
+      </div>
+      <div class="container py-5">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://i.imgur.com/X1MjVCA.png" class="card-img-top" alt="Loja 1">
+              <div class="card-body">
+                <h5 class="card-title">Cafeteria Exclusiva</h5>
+                <p class="card-text">Tenha um espaço para ler e Aproveitar o melhor da nossa cafeteria</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/66e719ed-bfbb-451b-96bf-75c475ce697b.png" class="card-img-top" alt="Loja 2">
+              <div class="card-body">
+                <h5 class="card-title">Bons livros e Cafés</h5>
+                <p class="card-text">Onde Leitura e boa comida se encontram no mesmo lugar</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://bing.com/th?id=OSK.3bd896c5a505b4d9fe744b1eeedd2fd4" class="card-img-top" alt="Loja 3">
+              <div class="card-body">
+                <h5 class="card-title">Nossos Doces Finos</h5>
+                <p class="card-text">Conheça nossos Doces!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Imagem Promocional -->
+    <div class="container my-5">
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <!-- Usei uma imagem de exemplo. Lembre-se de substituir o src e o alt. -->
+      <img src="https://images.pexels.com/photos/1106468/pexels-photo-1106468.jpeg" class="img-fluid rounded" alt="Banner promocional de livros em uma prateleira.">
+    </div>
+
+    <!-- Seção 3: Recomendações -->
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Recomendações para Você</h2>
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <div
+        class="row row-cols-1 row-cols-md-3 row-cols-lg-3 g-4 justify-content-center"
+      >
+        <!-- Card 1 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://m.media-amazon.com/images/I/71vZp6yONLL._SL1500_.jpg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Recomendado 1</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">An item</li>
+              <li class="list-group-item">A second item</li>
+              <li class="list-group-item">A third item</li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://m.media-amazon.com/images/I/81-Hk3onFyL._SL1500_.jpg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Recomendado 2</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">An item</li>
+              <li class="list-group-item">A second item</li>
+              <li class="list-group-item">A third item</li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col d-flex justify-content-center">
+          <div class="card" style="width: 18rem">
+            <img
+              src="https://m.media-amazon.com/images/I/81JidUZI5lL._SL1500_.jpg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Recomendado 3</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">An item</li>
+              <li class="list-group-item">A second item</li>
+              <li class="list-group-item">A third item</li>
+            </ul>
+            <div class="card-body">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#MeuModal"
+              >
+                Compre Agora!
+                
+              </button>
+            </div>
+          </div>
+        </div>
+       
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção 4: Nova Seção -->
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Nova Seção</h2>
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://m.media-amazon.com/images/I/A1lPmAv2hEL._SL1500_.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">O Povo Brasileiro - a Formação e o Sentido do Brasil </h5>
+              <p class="card-text">Obra magistral, e o maior desafio de Darcy Ribeiro, O povo brasileiro é uma tentativa de compreender quem somos, o que somos e a importância do nosso país. Talvez uma tarefa dura, mas imprescindível, pois segundo Darcy: “Este é um livro que quer ser participante, que aspira a influir sobre as pessoas e ajudar o Brasil a encontrar-se a si mesmo”.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="https://ler.amazon.com.br/sample/B015JQR1NS?clientId=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Leia uma Amostra
+                <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://m.media-amazon.com/images/I/816XIddDEuL._SL1500_.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Uma Mentira Bem Contada</h5>
+              <p class="card-text">Hailey Ashford e Ashton Beaumont se conhecem há quase uma década. Desde o início do namoro dos melhores amigos, ambos têm sido uma presença frequente na vida um do outro. Ela o acompanhou virar um jogador de futebol americano profissional. Ele esteve lá para prestigiá-la quando ela entrou no doutorado em Biotecnologia.
+
+Eles já passaram por muita coisas juntos.
+
+Mesmo assiim. </p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="https://ler.amazon.com.br/sample/B0G4N52BZQ?clientId=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Leia uma Amostra
+                <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://m.media-amazon.com/images/I/71yJLhQekBL._SL1251_.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">As Crônicas de Nárnia.  </h5>
+              <p class="card-text">agens ao fim do mundo, criaturas fantásticas e batalhas épicas entre o bem e o mal - o que mais um leitor poderia querer de um livro? O livro que tem tudo isso é 'O leão, a feiticeira e o guarda-roupa', escrito em 1949 por Clive Staples Lewis. MasLewis não parou por aí. Seis outros livros vieram depois e, juntos, ficaram conhecidos como 'As crônicas de Nárnia'. Nos últimos cinqüenta anos, </p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="https://ler.amazon.com.br/sample/B0BPVT6JZG?clientId=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Leia uma Amostra
+                <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://m.media-amazon.com/images/I/91g9Dvtf+jL._SL1500_.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">It,A Coisa!</h5>
+              <p class="card-text">Durante as férias de 1958, em uma pacata cidadezinha chamada Derry, um grupo de sete amigos começa a ver coisas estranhas. Um conta que viu um palhaço, outro que viu uma múmia. Finalmente, acabam descobrindo que estavam todos vendo a mesma coisa: um ser sobrenatural e maligno que pode assumir várias formas. É assim que Bill, Beverly, Eddie, Ben, Richie, Mike e Stan enfrentam a Coisa pela primeira vez.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="https://ler.amazon.com.br/sample/B00MEQSA4Q?clientId=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Leia uma Amostra
+                <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Vídeo Full-Width -->
+    <div class="container-fluid my-5 p-0">
+      <div class="card bg-dark text-white border-0 rounded-0">
+        <!-- O atributo 'poster' mostra uma imagem enquanto o vídeo carrega -->
+        <video 
+          poster="https://images.pexels.com/photos/274937/pexels-photo-274937.jpeg" 
+          class="card-img" 
+          style="height: 50vh; object-fit: cover;" 
+          autoplay 
+          loop 
+          muted>
+          <!-- Lembre-se de substituir o src pelo link do seu vídeo -->
+          <source src="https://www.pexels.com/pt-br/download/video/18997270/" type="video/mp4">
+          Seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center" style="background-color: rgba(0, 0, 0, 0.4);">
+          <h2 class="card-title display-4">Mergulhe em Novas Histórias</h2>
+          <p class="card-text text-center lead">Descubra mundos fantásticos e aventuras inesquecíveis em nossa coleção.</p>
+          <a href="#" class="btn btn-light btn-lg mt-3">
+            Ver Coleção <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Notícias -->
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Notícias em Tempo Real</h2>
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Card de Notícia 1 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/163064/play-stone-network-networked-163064.jpeg" class="card-img-top" alt="Notícia sobre economia" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Economia</span>
+              <h5 class="card-title">Brasil registra crescimento no setor de serviços</h5>
+              <p class="card-text">O setor de serviços surpreendeu o mercado com um crescimento acima do esperado no último trimestre, impulsionado pela tecnologia.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card de Notícia 2 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg" class="card-img-top" alt="Notícia sobre cultura" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Cultura</span>
+              <h5 class="card-title">Novo museu de arte moderna é inaugurado em São Paulo</h5>
+              <p class="card-text">A capital paulista ganha um novo espaço dedicado à arte contemporânea, com obras de artistas nacionais e internacionais.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card de Notícia 3 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/1261164/pexels-photo-1261164.jpeg" class="card-img-top" alt="Notícia sobre esportes" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-danger mb-2">Esportes</span>
+              <h5 class="card-title">Campeonato brasileiro entra na reta final com disputas acirradas</h5>
+              <p class="card-text">As próximas rodadas prometem fortes emoções para os torcedores, com confrontos diretos que podem definir o campeão de 2024.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Notícias -->
+    <div class="container my-5">
+      <h2 class="text-center mb-4">Novidades No Mundo Dos Livros!</h2>
+      <div class="text-center my-4">
+        <div class="spinner-grow text-primary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-secondary" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-success" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-danger" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-warning" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-info" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="spinner-grow text-dark" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Card de Notícia 1 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/163064/play-stone-network-networked-163064.jpeg" class="card-img-top" alt="Notícia sobre economia" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Economia</span>
+              <h5 class="card-title">Brasil registra crescimento no setor de serviços</h5>
+              <p class="card-text">O setor de serviços surpreendeu o mercado com um crescimento acima do esperado no último trimestre, impulsionado pela tecnologia.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card de Notícia 2 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg" class="card-img-top" alt="Notícia sobre cultura" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Cultura</span>
+              <h5 class="card-title">Novo museu de arte moderna é inaugurado em São Paulo</h5>
+              <p class="card-text">A capital paulista ganha um novo espaço dedicado à arte contemporânea, com obras de artistas nacionais e internacionais.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card de Notícia 3 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://images.pexels.com/photos/1261164/pexels-photo-1261164.jpeg" class="card-img-top" alt="Notícia sobre esportes" style="object-fit: cover; height: 200px;">
+            <div class="card-body">
+              <span class="badge bg-danger mb-2">Esportes</span>
+              <h5 class="card-title">Campeonato brasileiro entra na reta final com disputas acirradas</h5>
+              <p class="card-text">As próximas rodadas prometem fortes emoções para os torcedores, com confrontos diretos que podem definir o campeão de 2024.</p>
+            </div>
+            <div class="card-footer bg-transparent border-top-0">
+              <a href="#" class="btn btn-outline-primary">Leia mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Vídeo 2 -->
+    <div class="container-fluid my-5 p-0">
+      <div class="card bg-dark text-white border-0 rounded-0">
+        <!-- O atributo 'poster' mostra uma imagem enquanto o vídeo carrega -->
+        <video 
+          poster="https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg" 
+          class="card-img" 
+          style="height: 50vh; object-fit: cover;" 
+          autoplay 
+          loop 
+          muted>
+          <!-- Lembre-se de substituir o src pelo link do seu vídeo -->
+          <source src="https://www.pexels.com/pt-br/download/video/34739032/" type="video/mp4">
+          Seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center" style="background-color: rgba(0, 0, 0, 0.5);">
+          <h2 class="card-title display-4">Explore Nossos Autores</h2>
+          <p class="card-text text-center lead">Conheça as mentes criativas por trás das suas histórias favoritas.</p>
+          <a href="#" class="btn btn-outline-light btn-lg mt-3">Ver Autores</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção de Magia com Vídeo de Fundo -->
+    <div class="position-relative py-5 text-white">
+      <!-- Vídeo de Fundo -->
+      <video 
+        poster="https://images.pexels.com/photos/1287075/pexels-photo-1287075.jpeg" 
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2;" 
+        autoplay 
+        loop 
+        muted>
+        <!-- Vídeo de exemplo. Lembre-se de substituir pelo seu. -->
+        <source src="https://www.pexels.com/pt-br/download/video/34910653/" type="video/mp4">
+        Seu navegador não suporta a tag de vídeo.
+      </video>
+      <!-- Overlay escuro para legibilidade -->
+      <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: -1;"></div>
+
+      <div class="container">
+        <h2 class="text-center mb-5 display-4 text-shadow">Mais Vendidos: Magia</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+          
+          <!-- Card Magia 1 -->
+          <div class="col">
+            <div class="card h-100 bg-dark text-white">
+              <img src="https://m.media-amazon.com/images/I/81ibfYk4qmL._SY425_.jpg" class="card-img-top" alt="Livro Harry Potter e a Pedra Filosofal" style="height: 300px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Harry Potter e a Pedra Filosofal</h5>
+                <p class="card-text">A vida de Harry Potter muda para sempre no seu 11º aniversário, quando ele descobre que é um bruxo e tem uma vaga na Escola de Magia e Bruxaria de Hogwarts.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#MeuModal">Compre Agora!</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Magia 2 -->
+          <div class="col">
+            <div class="card h-100 bg-dark text-white">
+              <img src="https://m.media-amazon.com/images/I/819js3EQltL._SL1500_.jpg" class="card-img-top" alt="Livro O Senhor dos Anéis" style="height: 300px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">O Senhor dos Anéis: A Sociedade do Anel</h5>
+                <p class="card-text">Em uma terra fantástica e única, um hobbit recebe de presente de seu tio um anel mágico e maligno que precisa ser destruído antes que caia nas mãos do mal.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#MeuModal">Compre Agora!</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Magia 3 -->
+          <div class="col">
+            <div class="card h-100 bg-dark text-white">
+              <img src="https://m.media-amazon.com/images/I/71yJLhQekBL._SL1251_.jpg" class="card-img-top" alt="Livro As Crônicas de Nárnia" style="height: 300px; object-fit: cover;">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">As Crônicas de Nárnia</h5>
+                <p class="card-text">Viagens ao fim do mundo, criaturas fantásticas e batalhas épicas entre o bem e o mal. O livro que tem tudo isso é O Leão, a Feiticeira e o Guarda-Roupa.</p>
+                <div class="mt-auto">
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#MeuModal">Compre Agora!</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" tabindex="-1" id="MeuModal">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Selecione um Titulo!</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>Livro não escolhido!</p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Fechar
+            </button>
+            <button type="button" class="btn btn-primary">
+              Salvar Alterações.
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
